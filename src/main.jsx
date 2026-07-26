@@ -1,11 +1,11 @@
 import { createRoot } from 'react-dom/client'
 import './index.css'
 
-import Header from "./assets/header";
+import App from "./assets/App";
 
 
 createRoot(document.getElementById('root')).render(
-    <Header />
-    
   
+     <App />
+
 );

@@ -1,5 +1,6 @@
 import Header from "./header";
 import Body from "./body";
+import photo from './photo.jpg';
 
 export default function App (){
     return (
